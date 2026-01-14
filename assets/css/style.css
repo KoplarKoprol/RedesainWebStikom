@@ -275,13 +275,12 @@ footer {
 
 .map-placeholder {
     width: 100%;
-    height: 200px;
-    background-color: #ddd;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    height: 300px; /* Saya perbesar sedikit biar peta lebih enak dilihat */
+    background-color: #eee; /* Warna loading sementara */
+    border-radius: 8px;
+    overflow: hidden; /* Agar sudut peta ikut melengkung (rounded) */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Efek bayangan */
     margin-top: 20px;
-    border-radius: 5px;
 }
 
 /* Responsive Tambahan */
