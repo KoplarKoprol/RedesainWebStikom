@@ -55,7 +55,7 @@
 
 /* Hero Section */
 .hero {
-    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../images/banner-placeholder.jpg'); /* Ganti url gambar nanti */
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../image/lobbyStikom.jpg');
     background-size: cover;
     background-position: center;
     background-color: var(--primary-blue); /* Fallback color */
