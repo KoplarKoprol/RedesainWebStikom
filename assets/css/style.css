@@ -295,3 +295,35 @@ footer {
         grid-template-columns: 1fr; /* Tumpuk kontak form & info di HP */
     }
 }
+
+/* Wrapper untuk menggabungkan Gambar & Teks */
+.brand-wrapper {
+    display: flex;           /* Agar gambar & teks sejajar ke samping */
+    align-items: center;     /* Rata tengah vertikal */
+    gap: 10px;               /* Jarak antara logo dan tulisan */
+    text-decoration: none;   /* Hilangkan garis bawah link */
+}
+
+/* Pengaturan Gambar Logo */
+.brand-img {
+    height: 40px;            /* Tinggi fix, lebar menyesuaikan otomatis */
+    width: auto;
+    object-fit: contain;     /* Agar gambar tidak gepeng */
+}
+
+/* Pengaturan Teks Logo */
+.brand-text {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary-blue); /* Pastikan mengambil warna biru dari variabel */
+}
+
+/* Responsif di HP: Kecilkan sedikit agar muat */
+@media screen and (max-width: 768px) {
+    .brand-text {
+        font-size: 1.1rem; /* Ukuran font lebih kecil di HP */
+    }
+    .brand-img {
+        height: 30px;      /* Logo lebih kecil di HP */
+    }
+}
