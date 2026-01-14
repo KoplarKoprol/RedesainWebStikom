@@ -209,13 +209,19 @@ footer {
 }
 
 .news-image {
-    width: 200px;
-    min-height: 150px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #666;
-    flex-shrink: 0; /* Agar gambar tidak mengecil */
+    width: 600px;
+    min-width: 120px;      
+    overflow: hidden;
+    border-radius: 8px 0 0 8px;
+    margin-right: 15px;
+}
+
+.news-image img {
+    width: 100%;
+    height: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    display: block;
 }
 
 .news-content {
@@ -286,11 +292,12 @@ footer {
     
     .news-image {
         width: 100%;
-        height: 150px;
+        height: 200px;
+        border-radius: 8px 8px 0 0;
     }
 
     .contact-wrapper {
-        grid-template-columns: 1fr; /* Tumpuk kontak form & info di HP */
+        grid-template-columns: 1fr;
     }
 }
 
