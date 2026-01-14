@@ -303,43 +303,43 @@ footer {
 
 /* Wrapper untuk menggabungkan Gambar & Teks */
 .brand-wrapper {
-    display: flex;           /* Agar gambar & teks sejajar ke samping */
-    align-items: center;     /* Rata tengah vertikal */
-    gap: 10px;               /* Jarak antara logo dan tulisan */
-    text-decoration: none;   /* Hilangkan garis bawah link */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
 }
 
 /* Pengaturan Gambar Logo */
 .brand-img {
-    height: 40px;            /* Tinggi fix, lebar menyesuaikan otomatis */
+    height: 40px;
     width: auto;
-    object-fit: contain;     /* Agar gambar tidak gepeng */
+    object-fit: contain;
 }
 
 /* Pengaturan Teks Logo */
 .brand-text {
     font-size: 1.5rem;
     font-weight: bold;
-    color: var(--primary-blue); /* Pastikan mengambil warna biru dari variabel */
+    color: var(--primary-blue);
 }
 
 /* Responsif di HP: Kecilkan sedikit agar muat */
 @media screen and (max-width: 768px) {
     .brand-text {
-        font-size: 1.1rem; /* Ukuran font lebih kecil di HP */
+        font-size: 1.1rem;
     }
     .brand-img {
-        height: 30px;      /* Logo lebih kecil di HP */
+        height: 30px;
     }
 }
 
 /* --- MEGA FOOTER STYLE --- */
 
 .main-footer {
-    background-color: #0056b3; /* Warna Biru Gelap / Navy */
+    background-color: #0056b3;
     color: #e0e1dd;
     padding-top: 60px;
-    margin-top: auto; /* Agar footer selalu di bawah */
+    margin-top: auto;
     font-size: 0.9rem;
 }
 
@@ -362,7 +362,7 @@ footer {
 .footer-logo img {
     height: 50px;
     margin-right: 15px;
-    background: white; /* Biar logo terlihat jelas di background gelap */
+    background: white;
     padding: 2px;
     border-radius: 4px;
 }
@@ -394,7 +394,7 @@ footer {
 }
 
 .social-icons a:hover {
-    background-color: var(--accent-color); /* Warna oranye/kuning dari variabel */
+    background-color: var(--accent-color);
     transform: translateY(-3px);
 }
 
@@ -443,7 +443,7 @@ footer {
 .campus-info p {
     color: #ccc;
     font-size: 0.85rem;
-    margin-left: 20px; /* Indentasi agar rapi di bawah ikon */
+    margin-left: 20px;
 }
 
 .campus-info i, .main-contact i {
@@ -468,6 +468,6 @@ footer {
 /* Responsif Mobile */
 @media screen and (max-width: 768px) {
     .footer-container {
-        grid-template-columns: 1fr; /* Tumpuk jadi 1 kolom di HP */
+        grid-template-columns: 1fr;
     }
 }
